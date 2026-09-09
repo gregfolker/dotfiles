@@ -3,6 +3,7 @@
 "apt:ssh" = "latest"
 "apt:tree" = "latest"
 "apt:build-essential" = "latest"
+"apt:bash-completion" = "latest"
 
 [bootstrap.mise_shell_activate]
 bash_profile = "shims"
@@ -22,4 +23,6 @@ test -r ~/.functions && . ~/.functions
 test -r ~/.cargo/env && . ~/.cargo/env
 
 eval "$(starship init bash)"
+
+test -r /etc/bash_completion && . /etc/bash_completion
 ''' }
