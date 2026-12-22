@@ -83,7 +83,7 @@ function main() {
     mkdir -vp "$XDG_CONFIG_HOME/mise"
     shopt -s dotglob nullglob
     for file in ~/.dotfiles/mise/*; do
-        ln -svfF "$file" "$XDG_CONFIG_HOME/mise/$(basename "$file")"
+        ln -svf "$file" "$XDG_CONFIG_HOME/mise/$(basename "$file")"
     done
     shopt -u dotglob nullglob
 
